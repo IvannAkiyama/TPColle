@@ -6,6 +6,7 @@ use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\Billet;
 
+
 class BilletSeeder extends Seeder
 {
     /**
