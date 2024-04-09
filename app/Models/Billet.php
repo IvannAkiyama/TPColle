@@ -9,8 +9,8 @@ class Billet extends Model
 {
     use HasFactory;
     protected $fillable = [
-        BIL_DATE,
-        BIL_TITRE,
-        BIL_CONTENU,
+        'BIL_DATE',
+        'BIL_TITRE',
+        'BIL_CONTENU',
     ];
 }
