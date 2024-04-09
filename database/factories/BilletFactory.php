@@ -19,7 +19,7 @@ class BilletFactory extends Factory
         return [
             'BIL_DATE' => now(),
             'BIL_TITRE' => fake()->text(50),
-            'BIL_CONTENU' => fake()-text(200),
+            'BIL_CONTENU' => fake()->text(200),
         ];
     }
 }
