@@ -13,6 +13,9 @@ return new class extends Migration
     {
         Schema::create('billets', function (Blueprint $table) {
             $table->id();
+            $table->date('BIL_DATE');
+            $table->text('BIL_TITRE');
+            $table->text('BIL_CONTENU');
             $table->timestamps();
         });
     }
