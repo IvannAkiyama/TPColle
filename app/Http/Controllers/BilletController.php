@@ -13,7 +13,10 @@ class BilletController extends Controller
      */
     public function index()
     {
-        //
+        //Show all blog posts.
+        //$billets : local variable storing posts from the post table.
+        $billet = Billet::all();
+        return view('index',compact('billets'));
     }
 
     /**
