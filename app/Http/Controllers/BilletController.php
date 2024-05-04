@@ -41,6 +41,8 @@ class BilletController extends Controller
     public function show(Billet $billet)
     {
         //
+        $commentaires = $billet->commentaires;
+        return view('vBillet',compact('billet','commentaires'));
     }
 
     /**
