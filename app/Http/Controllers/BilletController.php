@@ -15,7 +15,7 @@ class BilletController extends Controller
     {
         //Show all blog posts.
         //$billets : local variable storing posts from the post table.
-        $billet = Billet::all();
+        $billets = Billet::all();
         return view('index',compact('billets'));
     }
 
