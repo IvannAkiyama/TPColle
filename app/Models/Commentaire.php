@@ -14,4 +14,9 @@ class Commentaire extends Model
         'COM_CONTENU',
         'billet_id',
     ];
+
+    public function billet()
+    {
+        return $this->belongsTo(Billet::class);
+    }
 }

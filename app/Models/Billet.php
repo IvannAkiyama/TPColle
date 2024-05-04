@@ -13,4 +13,9 @@ class Billet extends Model
         'BIL_TITRE',
         'BIL_CONTENU',
     ];
+
+    public function commentaires()
+    {
+        return $this->hasMany(Commentaire::class);
+    }
 }
