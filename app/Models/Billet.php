@@ -14,8 +14,13 @@ class Billet extends Model
         'BIL_CONTENU',
     ];
 
-    public function commentaires()
-    {
+    //Retrieve comments of a post.
+    public function commentaires(){
         return $this->hasMany(Commentaire::class);
+    }
+
+    //retrieve categories of a post.
+    public function categories(){
+        return $this->belongsToMany(Categorie::class);
     }
 }
