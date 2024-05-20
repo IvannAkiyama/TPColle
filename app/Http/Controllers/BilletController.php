@@ -6,6 +6,7 @@ use App\Http\Requests\StoreBilletRequest;
 use App\Http\Requests\UpdateBilletRequest;
 use App\Models\Billet;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Storage;
 
 class BilletController extends Controller
 {
@@ -20,7 +21,7 @@ class BilletController extends Controller
             $billets = Billet::all();
         }
         catch (\Illuminate\Database\QueryException $e){
-            Log::error('Erreur accès base de données');
+            Log::channel('projectError')->error('Erreur accès base de données');
             return view('errors.unavaible');
         }
         return view('index',compact('billets'));

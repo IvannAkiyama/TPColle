@@ -127,6 +127,11 @@ return [
             'path' => storage_path('logs/laravel.log'),
         ],
 
+        'projectError'=> [
+            'driver' => 'single',
+            'path' => storage_path('logs/project.log'),
+            'level' => 'error',
+        ],
     ],
 
 ];
