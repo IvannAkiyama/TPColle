@@ -2,8 +2,8 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
-// use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Models\Genre;
+use App\Models\Manga;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
@@ -13,11 +13,16 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
+        $genres = ['Shonen', 'Seinen', 'Shojo', 'Isekai', 'Tranche de vie'];
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        foreach ($genres as $nomGenre) {
+            $genre = Genre::create([
+                'lib_genre' => $nomGenre
+            ]);
+
+            Manga::factory(rand(5, 10))->create([
+                'genre_id' => $genre->id
+            ]);
+        }
     }
 }

@@ -1,0 +1,35 @@
+### Créer un compte
+POST http://127.0.0.1:8000/api/register
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Ivann",
+    "email": "ivann@test.com",
+    "password": "password123",
+    "password_confirmation": "password123"
+}
+
+### Se connecter
+POST http://127.0.0.1:8000/api/login
+Content-Type: application/json
+Accept: application/json
+
+{
+    "email": "ivann@test.com",
+    "password": "password123"
+}
+
+### Voir le profil
+GET http://127.0.0.1:8000/api/user
+Accept: application/json
+Authorization: Bearer 4|f7vcxMwwf60FroRSpANQs8Baw3NFJao5pEVqIOov0533c8c6
+
+### Récupérer la liste de tous les mangas avec le genre
+GET http://127.0.0.1:8000/api/mangas
+Accept: application/json
+
+### Afficher le détail d'un manga spécifique (Ex: ID 1)
+GET http://127.0.0.1:8000/api/mangas/1
+Accept: application/json
+Authorization: Bearer 7|vEBsha6fBJ5DxHttkP4VkGcsEGVVilNKmZKgIiCx4151e571

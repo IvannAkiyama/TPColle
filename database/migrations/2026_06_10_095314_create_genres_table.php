@@ -11,12 +11,10 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('billets', function (Blueprint $table) {
-            $table->id();
-            $table->date('BIL_DATE');
-            $table->text('BIL_TITRE');
-            $table->text('BIL_CONTENU');
-            $table->timestamps();
+        Schema::create('genres', function (Blueprint $blueprint) {
+            $blueprint->id(); 
+            $blueprint->text('lib_genre'); 
+            $blueprint->timestamps(); 
         });
     }
 
@@ -25,6 +23,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('billets');
+        Schema::dropIfExists('genres');
     }
 };
